@@ -57,6 +57,47 @@ Perfect for **monetizing short links** with **AdSense, banners, or branding**.
 
 ---
 
+YOURLS Version   : 1.9+
+PHP Version      : 7.4 – 8.3
+Database         : MariaDB / MySQL
+Environment      : XAMPP, Live Server
+Permalinks       : Pretty Permalinks
+
+---
+
+## [5.9] - 2025-10-30
+### Added
+- Custom logo with width/height control
+
+## [5.8] - 2025-10-30
+### Fixed
+- SQL error with Aura SQL
+- `unknown` keyword in short URL
+
+## [5.7] - 2025-10-30
+### Changed
+- Use `:url` placeholder for safe DB query
+
+## [5.6] - 2025-10-30
+### Fixed
+- Show correct target domain (not `/localhost/shorty/unknown`)
+
+## [5.5] - 2025-10-30
+### Fixed
+- Redirect URL not showing
+
+## [5.4] - 2025-10-30
+### Fixed
+- Background image not loading
+
+## [5.0] - 2025-10-30
+### Added
+- First fully working version
+
+---
+
+
+
 ## Example Use
 
 ```html
