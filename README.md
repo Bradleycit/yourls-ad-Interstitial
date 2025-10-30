@@ -60,7 +60,7 @@ Perfect for **monetizing short links** with **AdSense, banners, or branding**.
 ## Tested With
 
 | **YOURLS Version   : 1.9+**|
-PHP Version      : 7.4 – 8.3
+| **PHP Version      : 7.4 – 8.3**|
 Database         : MariaDB / MySQL
 Environment      : XAMPP, Live Server
 Permalinks       : Pretty Permalinks
