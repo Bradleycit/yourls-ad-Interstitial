@@ -67,7 +67,7 @@ Perfect for **monetizing short links** with **AdSense, banners, or branding**.
 
 ---
 
-## Change Log
+## Changelog
 
 ## [5.9] - 2025-10-30
 ### Added
