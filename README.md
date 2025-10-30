@@ -37,3 +37,63 @@ Perfect for **monetizing short links** with **AdSense, banners, or branding**.
 1. **Download** this repo
 2. Copy `ad-interstitial` folder to:
 
+3. **Activate** the plugin in YOURLS Admin → Plugins
+4. Go to **Ad Interstitial** settings
+5. Configure and **SAVE**
+
+---
+
+## Admin Settings
+
+| Setting | Description |
+|-------|------------|
+| **Enable Ad Page** | Turn on/off |
+| **Delay** | 1–60 seconds |
+| **Ad Code** | Paste AdSense, banner, HTML |
+| **Logo URL** | Direct link to `.png` or `.jpg` |
+| **Logo Size** | Width/Height in pixels |
+| **Background** | Color or Image URL |
+| **Repeat / Position** | Full CSS control |
+
+---
+
+## Example Use
+
+```html
+<!-- Paste in Ad Code -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+  style="display:block"
+  data-ad-client="ca-pub-123456789"
+  data-ad-slot="123456789"
+  data-ad-format="auto"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+
+
+
+Tested On
+
+YOURLS 1.9+
+PHP 7.4 – 8.3
+MariaDB / MySQL
+XAMPP / Live Server
+Pretty Permalinks
+
+
+
+
+
+
+
+Version,Changes
+v5.9,Added logo support
+v5.8,Fixed SQL + unknown keyword
+v5.7,Safe DB query with Aura SQL
+v5.6,Show correct target domain
+v5.5,Fixed redirect URL
+v5.4,Background image now works
+v5.0,First working version
+
+
+
