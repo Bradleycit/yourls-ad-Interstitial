@@ -71,29 +71,3 @@ Perfect for **monetizing short links** with **AdSense, banners, or branding**.
 
 
 
-
-Tested On
-
-YOURLS 1.9+
-PHP 7.4 – 8.3
-MariaDB / MySQL
-XAMPP / Live Server
-Pretty Permalinks
-
-
-
-
-
-
-
-Version,Changes
-v5.9,Added logo support
-v5.8,Fixed SQL + unknown keyword
-v5.7,Safe DB query with Aura SQL
-v5.6,Show correct target domain
-v5.5,Fixed redirect URL
-v5.4,Background image now works
-v5.0,First working version
-
-
-
