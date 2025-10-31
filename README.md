@@ -27,7 +27,7 @@ Perfect for **monetizing short links** with **AdSense, banners, or branding**.
 ![Ad Page with Logo](https://i.imgur.com/EXAMPLE1.png)  
 *Logo + Ad + Countdown*
 
-![Admin Settings](https://i.imgur.com/EXAMPLE2.png)  
+![Admin Settings](/raw/branch/main/Screenshot.png)  
 *Easy-to-use admin panel*
 
 ---
