@@ -24,7 +24,7 @@ Perfect for **monetizing short links** with **AdSense, banners, or branding**.
 
 ## Screenshots
 
-![Ad Page with Logo](https://i.imgur.com/EXAMPLE1.png)  
+![Ad Page with Logo](/Screenshot1.png)  
 *Logo + Ad + Countdown*
 
 ![Admin Settings](/Screenshot.png)  
